@@ -1,6 +1,6 @@
 # Arcade Scroller Universe
 
-**A retro text scroller and screensaver for Windows and Linux.** Funny and wise
+**A retro text scroller and screensaver for Windows, Linux and macOS.** Funny and wise
 sayings glide across the screen in colour gradients, over the night sky: real
 nebulae, galaxies and constellations at their true places, or a galaxy drawn
 anew, changing every minute or so.
@@ -14,6 +14,7 @@ anew, changing every minute or so.
 | Windows 10/11, x64 | [Installer](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-windows-x64-setup.exe) | [SHA-256](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-windows-x64-setup.exe.sha256) |
 | Windows 10/11, x64, portable | [ZIP](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-windows-x86_64.zip) | [SHA-256](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-windows-x86_64.zip.sha256) |
 | Linux, x86-64, glibc 2.39+ | [Archive](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-linux-x86_64.tar.gz) | [SHA-256](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-linux-x86_64.tar.gz.sha256) |
+| macOS 11+, Apple silicon and Intel | [Installer](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-macOS-universal-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-macOS-universal-Setup.zip.sha256) |
 
 A single native program with no runtime to install (no Python, no .NET).
 
@@ -45,7 +46,8 @@ A single native program with no runtime to install (no Python, no .NET).
   the built-in editor for texts and settings, and saved changes appear at once.
 - **Remembers** the text, mode, speed, colours and look you chose last.
 - **Screensaver** on Windows (`Arcade Scroller.scr`, with preview in the
-  screensaver settings) and on Linux Wayland desktops.
+  screensaver settings), on Linux Wayland desktops and on macOS (a module for
+  System Settings).
 
 ## Install
 
@@ -80,6 +82,20 @@ Sway, Hyprland): `./install-screensaver.sh --minutes 5`; undo with
 `./uninstall-screensaver.sh`. GNOME and X11 sessions are not supported for the
 screensaver.
 
+### macOS
+
+Unpack `Arcade-Scroller-Universe-macOS-universal-Setup.zip` and open the setup. It
+installs the app, and the screensaver if you like, for the current user; opened
+again, it updates or uninstalls them. For macOS 11 or later, on Apple silicon and
+Intel; tested on macOS 27 with Apple silicon.
+
+The setup is not notarized by Apple, so macOS stops it once: confirm the message,
+then choose **Open Anyway** under System Settings › Privacy & Security.
+
+Choose the screensaver under System Settings › Wallpaper › Screen Saver… (up to
+macOS 15: System Settings › Screen Saver); the waiting time is under Lock Screen.
+Your text files are in `~/Library/Application Support/Arcade Scroller`.
+
 ## Keys
 
 The program starts in fullscreen; `--windowed` opens a window. On-screen hints
@@ -109,7 +125,9 @@ are in German for now and fade out after ten seconds.
 **As a screensaver** the same keys steer it; Esc, Ctrl+Q or Ctrl+C end it, and
 so do the mouse and clicks unless "Mouse ends the screensaver" is switched off
 (in the editor, the setup or the text file). F1 opens the editor and ends the
-screensaver, and so does switching to another window.
+screensaver, and so does switching to another window. On macOS the system ends a
+screensaver on any key, so steer it in the app: it continues with what you last
+chose there. On a MacBook the F keys usually need fn; I opens the editor too.
 
 ## Text files
 
