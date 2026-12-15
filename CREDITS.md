@@ -4,18 +4,39 @@
 
 Arcade Scroller Universe draws every star, nebula and galaxy itself. It contains
 no photographs or other images of the sky, neither from the sources below nor
-from anyone else. The invented galaxy types are inspired by NASA/ESA images;
-none of those images is included.
+from anyone else. The invented galaxy types and the shapes of the nebulae (bubbles,
+butterflies, cliffs, rings …) are inspired by pictures of NASA, ESA, ESO and many
+amateur astronomers; none of those pictures is included, traced or processed.
 
-The real sky comes from a small catalogue of facts: positions, sizes,
-brightness, orientation and names of 261 deep-sky objects and 223 stars, and 22
-constellation figures. Most values were compiled from the references below; the
-position angles of the Messier galaxies, the morphology types, the feature tags
-and some magnitudes are our own rough estimates. All of it is rough on purpose. **The MIT License covers the program code. It claims no
-rights to these facts; they remain with their sources.**
+The real sky comes from a catalogue of facts: positions, sizes, brightness,
+orientation and names of about 1,250 nebulae, details of nebulae, star clusters and
+galaxies, 1,680 stars and 146 pulsars, and about 250 constellation figures. Most
+values were compiled from the references below; some sizes, angles, magnitudes
+and all words for shapes are our own rough estimates. All of it is rough on
+purpose. **The MIT License covers the program code. It claims no rights to these
+facts; they remain with their sources.**
 
 ## Sources and acknowledgements
 
+[docs/SKY.md](https://github.com/WaveboSF/Arcade-Scroller-Universe/blob/main/docs/SKY.md)
+names the source of every single nebula, detail and constellation figure added in
+version 2.1.
+
+- **VizieR**: This software has made use of the VizieR catalogue access tool, CDS,
+  Strasbourg, France (DOI 10.26093/cds/vizier; Ochsenbein, Bauer, Marcout 2000,
+  A&AS 143, 23). Positions, sizes, brightness and types come from these catalogues:
+  - Stars: The Bright Star Catalogue, 5th Revised Ed. (Hoffleit, Warren 1991), V/50.
+  - Galaxies: Third Reference Catalogue of Bright Galaxies (de Vaucouleurs and
+    others 1991), VII/155.
+  - Globular clusters: Harris 1996, AJ 112, 1487 (1997 edition), VII/202.
+  - Open clusters: Dias, Alessi, Moitinho, Lépine 2002, A&A 389, 871 (2015
+    edition), B/ocl.
+  - Pulsars: ATNF Pulsar Catalogue, Manchester, Hobbs, Teoh, Hobbs 2005, AJ 129,
+    1993, B/psr, <https://www.atnf.csiro.au/research/pulsar/psrcat/>.
+  - Nebulae: Sharpless 1959 (VII/20); Rodgers, Campbell, Whiteoak 1960 (VII/216);
+    van den Bergh 1966 (VII/21); Barnard 1927 (VII/220A); Magakian 2003, A&A 399,
+    141; Strasbourg-ESO Catalogue of Galactic Planetary Nebulae, Acker and others
+    1992 (V/84); A Catalogue of Galactic Supernova Remnants, Green 2019 (VII/284).
 - **Messier objects** (positions and magnitudes; sizes of M1–M55): The SEDS Messier Catalog
   Webpages, by Hartmut Frommert, Christine Kronberg, Guy McArthur and Mark
   Elowitz, SEDS, University of Arizona Chapter, Tucson, Arizona, 1994 to
@@ -61,12 +82,26 @@ rights to these facts; they remain with their sources.**
 
 ## Star map
 
-The 22 constellation stick figures follow, in simplified form, the figures of
+The stick figures of the 88 constellations follow, in simplified form, the figures of
 the IAU constellation charts by the IAU and Sky & Telescope magazine (Roger
 Sinnott & Rick Fienberg), <https://astro4edu.org/iau-constellation-diagrams/>,
 licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The
 program stores them as chains of star ids and draws them itself; no chart is
 included.
+
+## The skies of other peoples
+
+About 160 figures show what other peoples see between the same stars, from the
+Azure Dragon of China to the Llama of the Inka in the dark clouds of the Milky
+Way. Their stories belong to the peoples who tell them. We drew each figure
+ourselves from the stars or clouds that public sources name;
+[docs/SKY.md](https://github.com/WaveboSF/Arcade-Scroller-Universe/blob/main/docs/SKY.md)
+says of each whose sky it is, what it means and where we read about it.
+No data of other planetarium programs were used. Figures that a source calls
+secret or not meant for everyone were left out. If something is wrong, or should
+not be shown, please tell us in an
+[issue](https://github.com/WaveboSF/Arcade-Scroller-Universe/issues); we will
+correct it or take it out.
 
 ## Deep fields
 

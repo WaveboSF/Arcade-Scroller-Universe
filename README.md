@@ -2,20 +2,20 @@
 
 **A retro text scroller and screensaver for Windows, Linux and macOS.** Funny and wise
 sayings glide across the screen in colour gradients, over the night sky: real
-nebulae, galaxies and constellations at their true places, or a galaxy drawn
-anew, changing every minute or so.
+nebulae, galaxies and constellations of many peoples at their true places, or a
+galaxy drawn anew, changing every minute or so.
 
-**[Download Arcade Scroller Universe](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/tag/v2.0)**
+**[Download Arcade Scroller Universe](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/tag/v2.1)**
 
-![Arcade Scroller Universe: the Orion Nebula and a scrolling saying](docs/images/arcade-scroller-universe.png)
+![Arcade Scroller Universe: the Bubble Nebula and a scrolling saying](docs/images/arcade-scroller-universe.png)
 
 | Platform | Download | Checksum |
 |---|---|---|
-| Windows 10/11, x64 | [Installer](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-windows-x64-setup.exe) | [SHA-256](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-windows-x64-setup.exe.sha256) |
-| Windows 10/11, x64, portable | [ZIP](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-windows-x86_64.zip) | [SHA-256](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-windows-x86_64.zip.sha256) |
-| Linux, x86-64, glibc 2.39+ | [Installer (.run)](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-linux-x86_64-Setup.run) | [SHA-256](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-linux-x86_64-Setup.run.sha256) |
-| Linux, the same without installer | [Archive](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-linux-x86_64.tar.gz) | [SHA-256](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-linux-x86_64.tar.gz.sha256) |
-| macOS 11+, Apple silicon and Intel | [Installer](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-macOS-universal-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-macOS-universal-Setup.zip.sha256) |
+| Windows 10/11, x64 | [Installer](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.1/Arcade-Scroller-Universe-windows-x64-setup.exe) | [SHA-256](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.1/Arcade-Scroller-Universe-windows-x64-setup.exe.sha256) |
+| Windows 10/11, x64, portable | [ZIP](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.1/Arcade-Scroller-Universe-windows-x86_64.zip) | [SHA-256](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.1/Arcade-Scroller-Universe-windows-x86_64.zip.sha256) |
+| Linux, x86-64, glibc 2.39+ | [Installer (.run)](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.1/Arcade-Scroller-Universe-linux-x86_64-Setup.run) | [SHA-256](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.1/Arcade-Scroller-Universe-linux-x86_64-Setup.run.sha256) |
+| Linux, the same without installer | [Archive](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.1/Arcade-Scroller-Universe-linux-x86_64.tar.gz) | [SHA-256](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.1/Arcade-Scroller-Universe-linux-x86_64.tar.gz.sha256) |
+| macOS 11+, Apple silicon and Intel | [Installer](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.1/Arcade-Scroller-Universe-macOS-universal-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.1/Arcade-Scroller-Universe-macOS-universal-Setup.zip.sha256) |
 
 A single native program with no runtime to install (no Python, no .NET).
 
@@ -24,19 +24,28 @@ A single native program with no runtime to install (no Python, no .NET).
 - **Scrolling texts** with colour gradients (F2–F9), a wave, keypad motions
   (0–9: bottom / middle / top, calm / sine wave / raster bar) and an optional
   retro look with coarser resolution and scanlines.
-- **The real sky** on every second one: over 250 classic objects (all
-  Messier objects, some 130 nebulae such as the Horsehead, the Heart
-  and Soul, the Veil and Barnard's Loop, the jets of M87 and Centaurus A,
-  the Hubble and Webb deep fields, the Magellanic Clouds …) and 22
-  constellations at their true places, sizes and colours, with neighbours
-  where they belong (M31 with M32 and M110, M81 with M82, the Leo Triplet,
-  Stephan's Quintet) and the stick figures of the constellations.
+- **The real sky** on two of three: more than 1,500 views at their true places
+  and sizes, quiet enough for a dark room.
+  - **Nebulae** (over 400) and more than 110 of their most famous **details**, close up: the
+    Cosmic Cliffs, the Horsehead, the Elephant's Trunk, the Witch's Broom, the heart of
+    Orion … in 129 shapes. All are drawn by formula, so no picture
+    comes twice: natural colours, or the gold and teal of space telescopes.
+  - **All 88 constellations, and about [160 figures of other peoples](docs/SKY.md)**:
+    Chinese, Arabic, Babylonian, Māori, Hawaiian, Lakota, Ojibwe, Sámi and many more,
+    with faint lines before the Milky Way; the Llama of the Inka and the Emu of
+    Aboriginal Australia as dark clouds in it.
+  - **Galaxies and star clusters** (about 700) with their neighbours (M31 with M32
+    and M110, the Leo Triplet, Stephan's Quintet), the jets of M87 and Centaurus A,
+    the Hubble and Webb deep fields.
+  - The stars down to the fifth magnitude are the real ones, and now and then
+    one of 146 real **pulsars** flashes, tiny, at its true place.
+  ![Nine skies: the Cosmic Cliffs, the Llama of the Inka, the Jellyfish Nebula, the Helix Nebula, the Wintermaker of the Ojibwe, the Heart Nebula, the Ring Nebula, the Bubble, the Azure Dragon of China](docs/images/skies.png)
 - **A new sky every 30 to 90 seconds**: real or one of 21 galaxy types inspired by
   NASA/ESA images (spirals, barred and whirlpool galaxies, the Sombrero, ring
   and polar-ring galaxies, mergers, globular clusters, deep fields, lensing
   clusters …), with around 10,000 stars in faint true colours (warm old cores,
   blue-white young arms), fading from one to the next.
-- **Subtle space sights** on about every second invented sky: a black hole
+- **Subtle space sights** on about every second invented sky: a pulsar, a black hole
   with its lensed disk, two black holes of different mass orbiting their
   common centre of mass, a white hole fed by a red or blue supergiant, a giant
   planet passing its brown dwarf, or the little red dots of the early universe.
@@ -173,17 +182,22 @@ you ask it to: in the editor, and with K (the lines of the settings you changed)
 ## Sky data
 
 Everything on screen is drawn by the program itself; it contains no photographs
-or other images of the sky. The real sky comes from a small catalogue of facts
-(positions, sizes, brightness, names), compiled from the
+or other images of the sky. The real sky comes from a catalogue of facts
+(positions, sizes, brightness, names), compiled from the catalogues of bright
+stars, galaxies, clusters, nebulae and pulsars at
+[VizieR](https://vizier.cds.unistra.fr/) (CDS, Strasbourg), the
 [SEDS Messier Database](http://www.messier.seds.org/), SIMBAD (CDS, Strasbourg),
 the [NASA/IPAC Extragalactic Database](https://ned.ipac.caltech.edu/) (NED),
 [Wolfgang Steinicke's Revised NGC/IC Catalogue](https://spider.seds.org/ngc/revngcic.cgi),
 the Yale Bright Star Catalogue, the IAU star names and Wikipedia; a few single
 values come from the ESA/Hubble and ESO websites and other public references.
-The constellation figures follow the
+The 88 constellations follow the
 [IAU constellation charts](https://astro4edu.org/iau-constellation-diagrams/)
 by the IAU and Sky & Telescope magazine (Roger Sinnott & Rick Fienberg),
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), in simplified form.
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), in simplified form; the
+figures of other peoples were drawn from public sources, named one by one in
+[docs/SKY.md](docs/SKY.md). Their stories belong to the peoples who
+tell them; corrections are welcome.
 
 The MIT License covers the program code; it claims no rights to these facts.
 All sources and the credits they ask for are in [CREDITS.md](CREDITS.md).
