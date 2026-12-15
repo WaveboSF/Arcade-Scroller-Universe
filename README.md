@@ -137,6 +137,7 @@ are in German for now and fade out after ten seconds.
 
 | Key | Action |
 |---|---|
+| **Move the mouse** | **Quit, in full screen and as the screensaver** (a click or the wheel too) |
 | Esc / Ctrl+Q | Quit |
 | Space | Pause |
 | + / − (N) | Next / previous text |
@@ -145,7 +146,7 @@ are in German for now and fade out after ten seconds.
 | 0 – 9 | Motion (like the numeric keypad) |
 | F2 – F9 | File colours, six presets, random colours |
 | M | Playback: single / in order / shuffled |
-| Shift+M | The mouse ends the screensaver: on / off |
+| Shift+M | Moving the mouse ends it: on / off |
 | Left / Right | Speed (Shift ×5) |
 | Up / Down | Font size |
 | **K** | **Keep it: speed, font size, colours, wave … become the standard** |
@@ -157,11 +158,13 @@ are in German for now and fade out after ten seconds.
 | R | Repeat the current text (on / off) |
 | F12 | Back to the file's start state |
 
-**As a screensaver** the same keys steer it; Esc, Ctrl+Q or Ctrl+C end it, and
-so do the mouse and clicks unless "Mouse ends the screensaver" is switched off
-(in the editor, the setup or the text file). F1 opens the editor and ends the
+**Moving the mouse ends it**, the program in full screen and the screensaver alike,
+unless you switch that off (Shift+M, the editor, or the text file). A window
+(`--windowed`) does not mind the mouse.
+
+**As a screensaver** the same keys steer it; Esc, Ctrl+Q or Ctrl+C end it, too. F1 opens the editor and ends the
 screensaver, and so does switching to another window. On macOS the system ends a
-screensaver on any key, so steer it in the app: it continues with what you last
+screensaver on any key or mouse movement, whatever this setting says, so steer it in the app: it continues with what you last
 chose there. On a MacBook the F keys usually need fn; I opens the editor too.
 
 ## Text files
