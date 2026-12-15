@@ -13,7 +13,8 @@ anew, changing every minute or so.
 |---|---|---|
 | Windows 10/11, x64 | [Installer](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-windows-x64-setup.exe) | [SHA-256](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-windows-x64-setup.exe.sha256) |
 | Windows 10/11, x64, portable | [ZIP](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-windows-x86_64.zip) | [SHA-256](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-windows-x86_64.zip.sha256) |
-| Linux, x86-64, glibc 2.39+ | [Archive](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-linux-x86_64.tar.gz) | [SHA-256](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-linux-x86_64.tar.gz.sha256) |
+| Linux, x86-64, glibc 2.39+ | [Installer (.run)](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-linux-x86_64-Setup.run) | [SHA-256](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-linux-x86_64-Setup.run.sha256) |
+| Linux, the same without installer | [Archive](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-linux-x86_64.tar.gz) | [SHA-256](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-linux-x86_64.tar.gz.sha256) |
 | macOS 11+, Apple silicon and Intel | [Installer](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-macOS-universal-Setup.zip) | [SHA-256](https://github.com/WaveboSF/Arcade-Scroller-Universe/releases/download/v2.0/Arcade-Scroller-Universe-macOS-universal-Setup.zip.sha256) |
 
 A single native program with no runtime to install (no Python, no .NET).
@@ -44,7 +45,8 @@ A single native program with no runtime to install (no Python, no .NET).
   settings) and `Arcade Scroller_1.txt` (German). Add your own as
   `Arcade Scroller_2.txt` … `_9.txt`; F10 / F11 switch between them, F1 opens
   the built-in editor for texts and settings, and saved changes appear at once.
-- **Remembers** the text, mode, speed, colours and look you chose last.
+- **Remembers** the text, mode, speed, colours and look you chose last; K makes
+  them the standard for every text file.
 - **Screensaver** on Windows (`Arcade Scroller.scr`, with preview in the
   screensaver settings), on Linux Wayland desktops and on macOS (a module for
   System Settings).
@@ -71,14 +73,31 @@ double-click `install-screensaver.cmd` to use it as the screensaver
 Needs x86-64 with glibc 2.39 or newer (for example Ubuntu 24.04, Fedora 40);
 the SDL libraries are included.
 
+`Arcade-Scroller-Universe-linux-x86_64-Setup.run` installs the program for you
+alone, without an administrator password: menu entry, desktop icon and, if you
+like, the screensaver with the waiting time of your choice. A browser saves the
+file without the right to run it, so allow that first, in its properties
+(**Executable**) or in a terminal:
+
+```bash
+chmod +x Arcade-Scroller-Universe-linux-x86_64-Setup.run
+./Arcade-Scroller-Universe-linux-x86_64-Setup.run
+```
+
+Run a newer one to update: your text files, your settings and other files of yours
+in the folder stay. A right click on the menu entry offers **Change or uninstall**.
+`--help` lists the options for use without a window.
+
+Prefer no installation? Unpack the archive and start the program from its folder:
+
 ```bash
 tar -xzf Arcade-Scroller-Universe-linux-x86_64.tar.gz
 cd Arcade-Scroller-Universe-linux-x86_64
 ./start.sh
 ```
 
-As a screensaver on Wayland compositors with `ext-idle-notify-v1` (KDE Plasma,
-Sway, Hyprland): `./install-screensaver.sh --minutes 5`; undo with
+The screensaver works on Wayland compositors with `ext-idle-notify-v1` (KDE Plasma,
+Sway, Hyprland). With the archive: `./install-screensaver.sh --minutes 5`; undo with
 `./uninstall-screensaver.sh`. GNOME and X11 sessions are not supported for the
 screensaver.
 
@@ -120,6 +139,7 @@ are in German for now and fade out after ten seconds.
 | W / Shift+W, A / D | Wave height, wave frequency |
 | S / B | Stars / shadow on or off |
 | R | Repeat the current text (on / off) |
+| K | Keep the look: speed, font size, colours, wave … become the standard |
 | F12 | Back to the file's start state |
 
 **As a screensaver** the same keys steer it; Esc, Ctrl+Q or Ctrl+C end it, and
@@ -141,7 +161,8 @@ There's no place like 127.0.0.1.
 Rest is not idleness. — John Lubbock
 ```
 
-Invalid values fall back to the defaults; the program never changes your files.
+Invalid values fall back to the defaults. The program changes your files only when
+you ask it to: in the editor, and with K (the lines of the settings you changed).
 
 ## Sky data
 
