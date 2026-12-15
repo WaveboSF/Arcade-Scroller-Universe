@@ -45,8 +45,10 @@ A single native program with no runtime to install (no Python, no .NET).
   settings) and `Arcade Scroller_1.txt` (German). Add your own as
   `Arcade Scroller_2.txt` … `_9.txt`; F10 / F11 switch between them, F1 opens
   the built-in editor for texts and settings, and saved changes appear at once.
-- **Remembers** the text, mode, speed, colours and look you chose last; K makes
-  them the standard for every text file.
+- **Your look, kept with one key**: set speed, font size and colours with the keys
+  while it runs, then press **K**. From then on every start and every text file
+  begins that way.
+- **Remembers** the text, mode and look you chose last, also without K.
 - **Screensaver** on Windows (`Arcade Scroller.scr`, with preview in the
   screensaver settings), on Linux Wayland desktops and on macOS (a module for
   System Settings).
@@ -120,6 +122,10 @@ Your text files are in `~/Library/Application Support/Arcade Scroller`.
 The program starts in fullscreen; `--windowed` opens a window. On-screen hints
 are in German for now and fade out after ten seconds.
 
+> **Press K to keep what you have set.** Change speed (Left / Right), font size
+> (Up / Down) or colours (F2 – F9) until you like it, then press **K**: it becomes
+> the standard for every start and every text file.
+
 | Key | Action |
 |---|---|
 | Esc / Ctrl+Q | Quit |
@@ -133,13 +139,13 @@ are in German for now and fade out after ten seconds.
 | Shift+M | The mouse ends the screensaver: on / off |
 | Left / Right | Speed (Shift ×5) |
 | Up / Down | Font size |
+| **K** | **Keep it: speed, font size, colours, wave … become the standard** |
 | Page Up / Page Down | Retro resolution coarser / finer |
 | Home / End | Scanlines on / off |
 | C / Shift+C | Colour change faster / slower |
 | W / Shift+W, A / D | Wave height, wave frequency |
 | S / B | Stars / shadow on or off |
 | R | Repeat the current text (on / off) |
-| K | Keep the look: speed, font size, colours, wave … become the standard |
 | F12 | Back to the file's start state |
 
 **As a screensaver** the same keys steer it; Esc, Ctrl+Q or Ctrl+C end it, and
